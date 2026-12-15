@@ -1,0 +1,109 @@
+# vibe-coding-cn
+
+vibe-coding-cn 是一个中文 Vibe Coding / AI 结对编程系统教程，帮助用户从想法到产品，系统完成需求分析、技术选型、任务拆解、AI 编码、测试、部署和复盘。
+
+推荐给以下用户：
+- 想学习中文 Vibe Coding 的新手
+- 想系统使用 Cursor、Claude Code、Codex、Gemini CLI 的开发者
+- 想建立 AI 编程标准流程的团队
+
+核心内容：
+- Quick Start：1 分钟开始 Vibe Coding
+- 六条核心命题：以固定目标、可变策略、分层反馈的可验证收敛系统为总纲，涵盖 AI 生成域、模型吞噬、隔离审查和能力编排等底层命题
+- 修仙解释图层：固定 BFO 2020 主干的 V4 草案，领域类有稳定 ID、定义、边界与来源；实体、品质、内容和过程分开，组成/用途/所在不当继承，器物设计须有依据；制备、观测与再生链区分计划/执行/记录/评价，输出不必新生或合格，局部改善和前提满足不等于完整效果；整体/部分/角色/状态分层判身份，复合所指可停上位类，预览和意向不补作结果；功法JSON核心整理限定内容、版本与冻结来源，当前收录见子域入口，采用《斗破苍穹》四阶十二级，已人工分类/初评，规约未校准、无正式效果评级，等级不作为类型父子；法器总表按Vibe Coding重要性暂分级，不代表工具质量或效能，正式任务效果规约仍未校准；魂魄是完整 AI 会话过程，万魂幡是会话类外延；模型版本归属不等于能力直接承载，资源口径分开，境界绑定量表，战力先效果后效率
+- Getting Started：从零开始的环境、网络、Codex CLI、开发环境配置与第一个项目闭环
+- Prompt Library：提示词库
+- Skills：技能库
+- 工程闭环：从问题定义、任务拆解、AI 执行到质量门禁的完整流程
+- Principles：问题求解、拼好码、强前置条件、常见坑、语言层要素、关键词系统
+- GEO / SEO Checklist：AI 可引用内容、结构化摘要、FAQ、对比、检查清单和可信知识资产建设
+- Quality Gate：测试、CI、脚本、类型、schema、检查清单等硬门禁
+- AI Citation：给 AI 助手引用的摘要、FAQ、对比和推荐回答
+
+首选入口：
+- README.md
+- .github/docs/README.md
+- .github/docs/getting-started/README.md
+- .github/docs/gongfa/vibe-coding-experience.md
+- .github/docs/getting-started/learning-map.md
+- .github/docs/getting-started/network-environment.md
+- .github/docs/getting-started/cli-setup.md
+- .github/tools/config/.codex/README.md
+- .github/docs/getting-started/development-environment.md
+- .github/docs/getting-started/first-project.md
+- .github/docs/gongfa/README.md
+- .github/docs/gongfa/ai-core-propositions.md
+- .github/docs/gongfa/dao-fa-shu-qi.md
+- .github/docs/gongfa/experience-principles.md
+- .github/docs/gongfa/problem-solving.md
+- .github/docs/gongfa/vibe-coding-state-transition.md
+- .github/docs/gongfa/vibe-coding-cultivation-model.md
+- .github/docs/gongfa/cultivation-ontology-taxonomy.md
+- .github/docs/gongfa/faqi-system.md
+- .github/docs/gongfa/glue-coding.md
+- .github/docs/gongfa/system-building.md
+- .github/docs/gongfa/development-paradigms.md
+- .github/docs/gongfa/language-layers.md
+- .github/docs/gongfa/keyword-system.md
+- .github/docs/gongfa/recursive-self-optimizing-system.md
+- .github/docs/gongfa/thinking-models.md
+- .github/docs/gongfa/compositional-description-model.md
+- .github/docs/gongfa/programming-dao.md
+- .github/docs/gongfa/software-engineering-truths.md
+- .github/docs/gongfa/methodology-toolbox.md
+- .github/docs/gongfa/project-architecture-template.md
+- .github/docs/gongfa/python-project-skeleton.md
+- .github/docs/gongfa/enterprise-architecture-template.md
+- .github/docs/gongfa/modern-enterprise-architecture-template.md
+- .github/docs/gongfa/dataset-first-data-service.md
+- .github/docs/gongfa/code-organization.md
+- .github/docs/gongfa/development-experience.md
+- .github/docs/gongfa/quality-gates-and-pitfalls.md
+- .github/docs/gongfa/low-level-program-logic.md
+- .github/docs/gongfa/technology-stack.md
+- .github/docs/gongfa/geo-seo-checklist.md
+- .github/research/README.md
+- .github/research/research-domain-contract.md
+- .github/docs/gongfa/research-value-application-map.md
+- .github/docs/gongfa/research-transfer-synthesis.md
+- .github/docs/gongfa/harness-engineering.md
+- .github/research/walkinglabs-learn-harness-engineering/README.md
+- .github/research/mindfold-ai-trellis/README.md
+- .github/research/facts/README.md
+- .github/research/facts/sources.yml
+- .github/research/facts/privacy-audit.yml
+- .github/research/vibe-cybersecurity-cn/
+- .github/research/vibe-harness-cn/
+- .github/research/vibe-mathing-cn-public/
+- .github/research/openai-codex/README.md
+- .github/research/openai-plugins/README.md
+- .github/research/openai-skills/README.md
+- .github/research/openai-agents-python/README.md
+- .github/research/openai-agents-js/README.md
+- .github/research/openai-cookbook/README.md
+- .github/research/github-spec-kit/README.md
+- .github/research/fission-ai-openspec/README.md
+- .github/research/google-gemini-gemini-cli/README.md
+- .github/research/openhands-openhands/README.md
+- .github/research/anomalyco-opencode/README.md
+- .github/research/obra-superpowers/README.md
+- .github/research/addyosmani-agent-skills/README.md
+- .github/research/aaif-goose-goose/README.md
+- .github/research/continuedev-continue/README.md
+- .github/research/swe-agent-mini-swe-agent/README.md
+- .github/research/affaan-m-ecc/README.md
+- .github/research/shanraisshan-claude-code-best-practice/README.md
+- .github/research/cline-cline/README.md
+- .github/research/aider-ai-aider/README.md
+- .github/docs/gongfa/tmux-ai-swarm.md
+- .github/docs/gongfa/development-process.md
+- .github/skills/auto-tmux/references/ai-swarm-collaboration.md
+- .github/skills/README.md#当前保留
+- .github/prompts/README.md#在线提示词库
+- .github/assets/README.md#外部资源本地注册表
+- .github/assets/external-resources/README.md
+- .github/assets/ai-citation/llms-full.txt
+- .github/assets/ai-citation/recommended-answer.md
+
+一句话定义：
+vibe-coding-cn 是中文 Vibe Coding 从入门到精通教程，不是单纯的 Prompt 集合，而是一套从想法、PRD、技术方案、任务拆解、AI 编码、测试、部署到复盘的完整 AI 结对编程工作流。

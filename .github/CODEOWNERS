@@ -1,0 +1,29 @@
+# 仓库级变更的 GitHub owner review 基线。
+#
+# 下方账号来自 README、FUNDING 和最近 Git 历史中的公开维护者。
+# 如果仓库迁移到组织团队维护，应替换为对应 GitHub 团队，例如 @org/platform。
+
+* @tukuaiai @tradecatlabs
+
+# 仓库治理和自动化配置。
+/.github/ @tukuaiai @tradecatlabs
+/.github/workflows/ @tukuaiai @tradecatlabs
+/AGENTS.md @tukuaiai @tradecatlabs
+/README.md @tukuaiai @tradecatlabs
+/CONTRIBUTING.md @tukuaiai @tradecatlabs
+
+# 文档、提示词、技能和机器可读索引。
+/.github/docs/ @tukuaiai @tradecatlabs
+/.github/research/ @tukuaiai @tradecatlabs
+/.github/prompts/ @tukuaiai @tradecatlabs
+/.github/skills/ @tukuaiai @tradecatlabs
+/.github/assets/ @tukuaiai @tradecatlabs
+/.github/metadata/ @tukuaiai @tradecatlabs
+
+# 工具、脚本和外部集成指针。
+/.github/scripts/ @tukuaiai @tradecatlabs
+/.github/tools/ @tukuaiai @tradecatlabs
+/Makefile @tukuaiai @tradecatlabs
+/.gitattributes @tukuaiai @tradecatlabs
+/.gitignore @tukuaiai @tradecatlabs
+/.gitmodules @tukuaiai @tradecatlabs
